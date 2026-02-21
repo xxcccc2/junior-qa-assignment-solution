@@ -1,0 +1,17 @@
+{
+  "name": "02-playwright",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "node scripts/title-check.js",
+    "test:2browsers": "node scripts/title-check.js",
+    "report": "node scripts/title-check.js > test-run.log"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2"
+  }
+}

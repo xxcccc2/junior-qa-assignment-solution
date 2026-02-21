@@ -1,0 +1,6 @@
+Target URL: https://playwright.dev/
+Expected title pattern: /Playwright/
+
+Execution results:
+- [PASS] chromium: "Fast and reliable end-to-end testing for modern web apps | Playwright"
+- [PASS] firefox: "Fast and reliable end-to-end testing for modern web apps | Playwright"
